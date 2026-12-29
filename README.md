@@ -4,8 +4,8 @@
 
 # Balanced brackets checker
 
-For each line of a text file, say whether its brackets are balanced and
-properly nested. Only `( ) [ ] { }` count, wherever they stand; every other
+For each line of a text file, report whether its brackets are balanced
+and properly nested. Only `( ) [ ] { }` count, wherever they stand; every other
 character is ignored. A line ends only at LF, so empty lines (including a
 first or last empty line) are real lines, and characters such as vertical
 tab, form feed, U+0085, U+2028, U+2029, BOM and NUL are ordinary content.

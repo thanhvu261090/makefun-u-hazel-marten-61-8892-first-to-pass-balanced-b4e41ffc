@@ -1,4 +1,4 @@
-// Balanced brackets checker.
+// Balanced brackets checker: one true/false verdict per input line.
 // Reads the only file in MAKEFUN_INPUT_DIR (fallback /input), named <id>.in,
 // and writes MAKEFUN_OUTPUT_DIR (fallback /output)/<id>.out.
 // One output line per input line: "true" or "false", each ending with LF.
